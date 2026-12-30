@@ -491,17 +491,22 @@
       "sector": "discretionary",
       "signal_date": "2026-11-19",
       "symbol": "MCD"
-    }
-  ],
-  "last_evaluation_date": "2026-12-29",
-  "pending": [
+    },
     {
+      "actual_return": 0.0009634131764530984,
+      "benchmark_return": 0.0012487623566455053,
+      "direction_correct": true,
+      "excess_return": -0.00028534918019240685,
       "expected_return": 0.017791170868575845,
       "id": "2026-12-22:NEE",
+      "resolution_date": "2026-12-30",
       "sector": "utilities",
       "signal_date": "2026-12-22",
       "symbol": "NEE"
-    },
+    }
+  ],
+  "last_evaluation_date": "2026-12-30",
+  "pending": [
     {
       "expected_return": 0.11660182980725375,
       "id": "2026-12-28:TMUS",
@@ -529,6 +534,13 @@
       "sector": "discretionary",
       "signal_date": "2026-12-29",
       "symbol": "TSLA"
+    },
+    {
+      "expected_return": 0.0640924511209009,
+      "id": "2026-12-30:TMUS",
+      "sector": "communication",
+      "signal_date": "2026-12-30",
+      "symbol": "TMUS"
     }
   ],
   "schema_version": 1
